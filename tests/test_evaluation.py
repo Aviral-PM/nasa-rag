@@ -1,4 +1,5 @@
 import unittest
+
 from evals.harness import cases, score, summarize
 
 
@@ -14,16 +15,18 @@ class Evaluation(unittest.TestCase):
     def test_strict_support(self):
         pages = {("a", 1): "test wrong", ("b", 2): "test right"}
         urls = {"a": "u", "b": "v"}
-        case = dict(id="p", report="b", page=2, anchor="right")
+        case = {"id": "p", "report": "b", "page": 2, "anchor": "right"}
 
         def predict(answer, gold=case, url="v#page=2"):
             return score(
                 gold,
-                dict(
-                    ranking=[dict(report=r, page=p) for r, p in pages],
-                    answer=answer,
-                    citation=dict(report="b", page=2, url=url) if answer else None,
-                ),
+                {
+                    "ranking": [{"report": r, "page": p} for r, p in pages],
+                    "answer": answer,
+                    "citation": {"report": "b", "page": 2, "url": url}
+                    if answer
+                    else None,
+                },
                 pages,
                 urls,
             )

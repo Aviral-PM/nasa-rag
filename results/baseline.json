@@ -1,0 +1,3671 @@
+{
+  "split": "dev",
+  "summary": {
+    "recall_at_5": 0.9583333333333334,
+    "citation_validity": 0.8148148148148148,
+    "correct_abstentions": 6,
+    "bar": {
+      "recall_at_5": 0.85,
+      "citation_validity": 0.95,
+      "correct_abstentions": 8
+    },
+    "passed": {
+      "recall_at_5": true,
+      "citation_validity": false,
+      "correct_abstentions": false
+    },
+    "answerable": 24,
+    "unanswerable": 10,
+    "hits": 23,
+    "citations": 27,
+    "located": 27,
+    "valid": 22,
+    "supported_answer_rate": 0.9166666666666666,
+    "top1": 0.9166666666666666,
+    "answered_positives": 23
+  },
+  "rows": [
+    {
+      "id": "dev-01",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240001510",
+          "page": 7
+        },
+        {
+          "report": "20180006746",
+          "page": 2
+        },
+        {
+          "report": "20260000582",
+          "page": 1
+        },
+        {
+          "report": "20240014856",
+          "page": 2
+        },
+        {
+          "report": "20240014856",
+          "page": 22
+        }
+      ],
+      "score": 4.3218,
+      "answer": "The maximum airspeed is constrained to 10 m/s horizontally and 3 m/s vertically.",
+      "citation": {
+        "report": "20240001510",
+        "page": 7,
+        "url": "https://ntrs.nasa.gov/api/citations/20240001510/downloads/1699_Koning_TM_082124.pdf#page=7"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20220018746",
+            "page": 85
+          },
+          {
+            "report": "20205008552",
+            "page": 4
+          },
+          {
+            "report": "20240014856",
+            "page": 8
+          },
+          {
+            "report": "20240014856",
+            "page": 2
+          },
+          {
+            "report": "20240014856",
+            "page": 4
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240001510",
+            "page": 7
+          },
+          {
+            "report": "20180006746",
+            "page": 2
+          },
+          {
+            "report": "20260000582",
+            "page": 1
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20220018746",
+            "page": 86
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240014856",
+            "page": 8
+          },
+          {
+            "report": "20240014856",
+            "page": 2
+          },
+          {
+            "report": "20240014856",
+            "page": 4
+          },
+          {
+            "report": "20220018746",
+            "page": 86
+          },
+          {
+            "report": "20220018746",
+            "page": 85
+          }
+        ]
+      },
+      "ms": 67.43
+    },
+    {
+      "id": "dev-02",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240001510",
+          "page": 8
+        },
+        {
+          "report": "20180006746",
+          "page": 2
+        },
+        {
+          "report": "20205008226",
+          "page": 6
+        },
+        {
+          "report": "20205008226",
+          "page": 3
+        },
+        {
+          "report": "20240001510",
+          "page": 7
+        }
+      ],
+      "score": 6.9262,
+      "answer": "The minimum thickness for the rotor was set to 5% because of the high first frequency flapping requirements.",
+      "citation": {
+        "report": "20240001510",
+        "page": 8,
+        "url": "https://ntrs.nasa.gov/api/citations/20240001510/downloads/1699_Koning_TM_082124.pdf#page=8"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20240001510",
+            "page": 6
+          },
+          {
+            "report": "20180006746",
+            "page": 1
+          },
+          {
+            "report": "20240013701",
+            "page": 9
+          },
+          {
+            "report": "20240013701",
+            "page": 1
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20205008226",
+            "page": 3
+          },
+          {
+            "report": "20240013701",
+            "page": 12
+          },
+          {
+            "report": "20205008226",
+            "page": 6
+          },
+          {
+            "report": "20180006746",
+            "page": 1
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20180006746",
+            "page": 1
+          },
+          {
+            "report": "20240001510",
+            "page": 1
+          },
+          {
+            "report": "20240001510",
+            "page": 3
+          },
+          {
+            "report": "20240013701",
+            "page": 1
+          }
+        ]
+      },
+      "ms": 39.76
+    },
+    {
+      "id": "dev-03",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240001510",
+          "page": 8
+        },
+        {
+          "report": "20180006746",
+          "page": 2
+        },
+        {
+          "report": "20260000582",
+          "page": 10
+        },
+        {
+          "report": "20240001510",
+          "page": 1
+        },
+        {
+          "report": "20240001510",
+          "page": 3
+        }
+      ],
+      "score": 8.648,
+      "answer": "AeroVironment Inc.’s PROP code was utilized for rotor performance predictions of the final Mars Helicopter rotor.",
+      "citation": {
+        "report": "20240001510",
+        "page": 8,
+        "url": "https://ntrs.nasa.gov/api/citations/20240001510/downloads/1699_Koning_TM_082124.pdf#page=8"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20240001510",
+            "page": 6
+          },
+          {
+            "report": "20240001510",
+            "page": 7
+          },
+          {
+            "report": "20180006746",
+            "page": 2
+          },
+          {
+            "report": "20240013701",
+            "page": 7
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20260000582",
+            "page": 10
+          },
+          {
+            "report": "20205008552",
+            "page": 16
+          },
+          {
+            "report": "20205008553",
+            "page": 15
+          },
+          {
+            "report": "20240001510",
+            "page": 12
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20180006746",
+            "page": 1
+          },
+          {
+            "report": "20260000582",
+            "page": 10
+          },
+          {
+            "report": "20240001510",
+            "page": 12
+          }
+        ]
+      },
+      "ms": 84.89
+    },
+    {
+      "id": "dev-04",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20205008552",
+          "page": 3
+        },
+        {
+          "report": "20205008552",
+          "page": 2
+        },
+        {
+          "report": "20205008552",
+          "page": 10
+        },
+        {
+          "report": "20260000582",
+          "page": 2
+        },
+        {
+          "report": "20240001510",
+          "page": 6
+        }
+      ],
+      "score": 8.1239,
+      "answer": "The University of Maryland aircraft, MARV, was designed for a weight of 50 kg with a rotor diameter of 4.26 m, range of 25 km, and endurance of 39 min.",
+      "citation": {
+        "report": "20205008552",
+        "page": 3,
+        "url": "https://ntrs.nasa.gov/api/citations/20205008552/downloads/1440_Withrow_101220.pdf#page=3"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20240001510",
+            "page": 6
+          },
+          {
+            "report": "20205008552",
+            "page": 2
+          },
+          {
+            "report": "20205008552",
+            "page": 4
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20210011034",
+            "page": 1
+          },
+          {
+            "report": "20180006746",
+            "page": 14
+          },
+          {
+            "report": "20210011034",
+            "page": 6
+          },
+          {
+            "report": "20220018746",
+            "page": 102
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20205008552",
+            "page": 2
+          },
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 4
+          },
+          {
+            "report": "20205008552",
+            "page": 10
+          }
+        ]
+      },
+      "ms": 44.5
+    },
+    {
+      "id": "dev-05",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20205008552",
+          "page": 14
+        },
+        {
+          "report": "20240013701",
+          "page": 6
+        },
+        {
+          "report": "20205008552",
+          "page": 17
+        },
+        {
+          "report": "20205008552",
+          "page": 16
+        },
+        {
+          "report": "20205008552",
+          "page": 15
+        }
+      ],
+      "score": 9.1166,
+      "answer": "With the baseline payload of 2 kg, significant range (8 km) or hover time (15 min) was available for conducting the science missions.",
+      "citation": {
+        "report": "20205008552",
+        "page": 14,
+        "url": "https://ntrs.nasa.gov/api/citations/20205008552/downloads/1440_Withrow_101220.pdf#page=14"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008552",
+            "page": 14
+          },
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20205008552",
+            "page": 4
+          },
+          {
+            "report": "20240013701",
+            "page": 6
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008552",
+            "page": 14
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20205008552",
+            "page": 16
+          },
+          {
+            "report": "20205008553",
+            "page": 5
+          },
+          {
+            "report": "20205008226",
+            "page": 38
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 14
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20240013701",
+            "page": 6
+          },
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 16
+          }
+        ]
+      },
+      "ms": 101.27
+    },
+    {
+      "id": "dev-06",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20205008552",
+          "page": 17
+        },
+        {
+          "report": "20205008552",
+          "page": 15
+        },
+        {
+          "report": "20260000582",
+          "page": 1
+        },
+        {
+          "report": "20240015197",
+          "page": 2
+        },
+        {
+          "report": "20205008553",
+          "page": 3
+        }
+      ],
+      "score": 8.1206,
+      "answer": "Results of this study applied to the current Ingenuity form factor could enable a 1.3 kg science payload.",
+      "citation": {
+        "report": "20205008552",
+        "page": 17,
+        "url": "https://ntrs.nasa.gov/api/citations/20205008552/downloads/1440_Withrow_101220.pdf#page=17"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20240015197",
+            "page": 2
+          },
+          {
+            "report": "20220018746",
+            "page": 10
+          },
+          {
+            "report": "20205008553",
+            "page": 6
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 1
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20220018746",
+            "page": 46
+          },
+          {
+            "report": "20205008226",
+            "page": 40
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20205008553",
+            "page": 6
+          },
+          {
+            "report": "20205008552",
+            "page": 1
+          },
+          {
+            "report": "20205008552",
+            "page": 2
+          }
+        ]
+      },
+      "ms": 61.66
+    },
+    {
+      "id": "dev-07",
+      "positive": true,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20205008226",
+          "page": 3
+        },
+        {
+          "report": "20180006746",
+          "page": 2
+        },
+        {
+          "report": "20205008552",
+          "page": 8
+        },
+        {
+          "report": "20240001510",
+          "page": 6
+        },
+        {
+          "report": "20240001510",
+          "page": 7
+        }
+      ],
+      "score": -1.2138,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008226",
+            "page": 1
+          },
+          {
+            "report": "20205008552",
+            "page": 14
+          },
+          {
+            "report": "20205008226",
+            "page": 2
+          },
+          {
+            "report": "20205008226",
+            "page": 39
+          },
+          {
+            "report": "20205008226",
+            "page": 6
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008226",
+            "page": 2
+          },
+          {
+            "report": "20205008226",
+            "page": 3
+          },
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20205008226",
+            "page": 1
+          },
+          {
+            "report": "20180006746",
+            "page": 1
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008226",
+            "page": 2
+          },
+          {
+            "report": "20205008226",
+            "page": 1
+          },
+          {
+            "report": "20205008226",
+            "page": 3
+          },
+          {
+            "report": "20205008226",
+            "page": 39
+          },
+          {
+            "report": "20180006746",
+            "page": 1
+          }
+        ]
+      },
+      "ms": 88.22
+    },
+    {
+      "id": "dev-08",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20205008226",
+          "page": 27
+        },
+        {
+          "report": "20205008226",
+          "page": 28
+        },
+        {
+          "report": "20205008226",
+          "page": 4
+        },
+        {
+          "report": "20240015197",
+          "page": 22
+        },
+        {
+          "report": "20240015197",
+          "page": 5
+        }
+      ],
+      "score": 7.0302,
+      "answer": "For example, for a collective of 10 Deg., increasing the vehicle mass from 19.8kg to 20kg resulted in going from a successful deceleration from 5km to 4.3km to a profile in which the vehicle descent cannot be arrested.",
+      "citation": {
+        "report": "20205008226",
+        "page": 27,
+        "url": "https://ntrs.nasa.gov/api/citations/20205008226/downloads/1439_Young_093020.pdf#page=27"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008226",
+            "page": 27
+          },
+          {
+            "report": "20205008226",
+            "page": 28
+          },
+          {
+            "report": "20240014856",
+            "page": 3
+          },
+          {
+            "report": "20240013701",
+            "page": 6
+          },
+          {
+            "report": "20240015197",
+            "page": 20
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008226",
+            "page": 27
+          },
+          {
+            "report": "20140005805",
+            "page": 11
+          },
+          {
+            "report": "20240015197",
+            "page": 2
+          },
+          {
+            "report": "20240015197",
+            "page": 5
+          },
+          {
+            "report": "20240015197",
+            "page": 4
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008226",
+            "page": 27
+          },
+          {
+            "report": "20205008226",
+            "page": 28
+          },
+          {
+            "report": "20240015197",
+            "page": 2
+          },
+          {
+            "report": "20140005805",
+            "page": 11
+          },
+          {
+            "report": "20240014856",
+            "page": 11
+          }
+        ]
+      },
+      "ms": 75.0
+    },
+    {
+      "id": "dev-09",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240014856",
+          "page": 8
+        },
+        {
+          "report": "20240014856",
+          "page": 9
+        },
+        {
+          "report": "20220018746",
+          "page": 82
+        },
+        {
+          "report": "20220018746",
+          "page": 76
+        },
+        {
+          "report": "20240014856",
+          "page": 23
+        }
+      ],
+      "score": 7.6992,
+      "answer": "The MEDA data has a sampling frequency of up to 2 Hz, prohibiting fitting a meaningful length scale 𝐿, which was left as the default from the MIL-F-8785.",
+      "citation": {
+        "report": "20240014856",
+        "page": 8,
+        "url": "https://ntrs.nasa.gov/api/citations/20240014856/downloads/1763_Aagren_Final_112024.pdf#page=8"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240014856",
+            "page": 8
+          },
+          {
+            "report": "20240014856",
+            "page": 14
+          },
+          {
+            "report": "20240014856",
+            "page": 9
+          },
+          {
+            "report": "20240014856",
+            "page": 23
+          },
+          {
+            "report": "20220018746",
+            "page": 86
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240014856",
+            "page": 8
+          },
+          {
+            "report": "20240003496",
+            "page": 9
+          },
+          {
+            "report": "20220018746",
+            "page": 76
+          },
+          {
+            "report": "20220018746",
+            "page": 77
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240014856",
+            "page": 8
+          },
+          {
+            "report": "20240014856",
+            "page": 23
+          },
+          {
+            "report": "20220018746",
+            "page": 74
+          },
+          {
+            "report": "20220018746",
+            "page": 82
+          },
+          {
+            "report": "20240014856",
+            "page": 14
+          }
+        ]
+      },
+      "ms": 49.25
+    },
+    {
+      "id": "dev-10",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240014856",
+          "page": 15
+        },
+        {
+          "report": "20240014856",
+          "page": 16
+        },
+        {
+          "report": "20240001510",
+          "page": 6
+        },
+        {
+          "report": "20240014856",
+          "page": 2
+        },
+        {
+          "report": "20205008552",
+          "page": 3
+        }
+      ],
+      "score": 7.4792,
+      "answer": "Results Flights 68 and 69 occurred in Neretva Vallis on the Martian mornings of December 20th and 22nd, 2023, respectively.",
+      "citation": {
+        "report": "20240014856",
+        "page": 15,
+        "url": "https://ntrs.nasa.gov/api/citations/20240014856/downloads/1763_Aagren_Final_112024.pdf#page=15"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240014856",
+            "page": 15
+          },
+          {
+            "report": "20240014856",
+            "page": 16
+          },
+          {
+            "report": "20240014856",
+            "page": 17
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240001510",
+            "page": 6
+          },
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20240014856",
+            "page": 16
+          },
+          {
+            "report": "20240014856",
+            "page": 15
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240014856",
+            "page": 15
+          },
+          {
+            "report": "20240014856",
+            "page": 16
+          },
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20240014856",
+            "page": 2
+          },
+          {
+            "report": "20205008552",
+            "page": 2
+          }
+        ]
+      },
+      "ms": 49.17
+    },
+    {
+      "id": "dev-11",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240014856",
+          "page": 16
+        },
+        {
+          "report": "20240014856",
+          "page": 18
+        },
+        {
+          "report": "20240014856",
+          "page": 9
+        },
+        {
+          "report": "20240014856",
+          "page": 17
+        },
+        {
+          "report": "20240014856",
+          "page": 15
+        }
+      ],
+      "score": 8.5364,
+      "answer": "The flights were nearly identical, with the exception of the sweep amplitude, where Flight 69 featured a larger amplitude of 0.7 degrees compared to 0.6 degrees in Flight 68.",
+      "citation": {
+        "report": "20240014856",
+        "page": 16,
+        "url": "https://ntrs.nasa.gov/api/citations/20240014856/downloads/1763_Aagren_Final_112024.pdf#page=16"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240014856",
+            "page": 16
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240014856",
+            "page": 15
+          },
+          {
+            "report": "20240014856",
+            "page": 17
+          },
+          {
+            "report": "20240014856",
+            "page": 9
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240014856",
+            "page": 16
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240014856",
+            "page": 9
+          },
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20210011034",
+            "page": 13
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240014856",
+            "page": 16
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20240014856",
+            "page": 9
+          },
+          {
+            "report": "20240014856",
+            "page": 10
+          }
+        ]
+      },
+      "ms": 94.77
+    },
+    {
+      "id": "dev-12",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240014856",
+          "page": 20
+        },
+        {
+          "report": "20240014856",
+          "page": 18
+        },
+        {
+          "report": "20240014856",
+          "page": 19
+        },
+        {
+          "report": "20240014856",
+          "page": 1
+        },
+        {
+          "report": "20240014856",
+          "page": 7
+        }
+      ],
+      "score": 6.0606,
+      "answer": "The data quality from Flight 68 was too low to support computing meaningful JIO responses.",
+      "citation": {
+        "report": "20240014856",
+        "page": 20,
+        "url": "https://ntrs.nasa.gov/api/citations/20240014856/downloads/1763_Aagren_Final_112024.pdf#page=20"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240014856",
+            "page": 1
+          },
+          {
+            "report": "20240014856",
+            "page": 7
+          },
+          {
+            "report": "20240014856",
+            "page": 13
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240014856",
+            "page": 7
+          },
+          {
+            "report": "20240014856",
+            "page": 19
+          },
+          {
+            "report": "20240014856",
+            "page": 1
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240014856",
+            "page": 20
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240014856",
+            "page": 7
+          },
+          {
+            "report": "20240014856",
+            "page": 1
+          },
+          {
+            "report": "20240014856",
+            "page": 19
+          }
+        ]
+      },
+      "ms": 39.18
+    },
+    {
+      "id": "dev-13",
+      "positive": true,
+      "rank": 2,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20140005805",
+          "page": 11
+        },
+        {
+          "report": "20240000024",
+          "page": 2
+        },
+        {
+          "report": "20240000024",
+          "page": 1
+        },
+        {
+          "report": "20240000024",
+          "page": 15
+        },
+        {
+          "report": "20240000024",
+          "page": 10
+        }
+      ],
+      "score": 8.1712,
+      "answer": "Parachutes The Orion system deploys two drogue parachutes followed by three main parachutes for final descent to landing.",
+      "citation": {
+        "report": "20140005805",
+        "page": 11,
+        "url": "https://ntrs.nasa.gov/api/citations/20140005805/downloads/20140005805.pdf#page=11"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20140005805",
+            "page": 11
+          },
+          {
+            "report": "20240002934",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 2
+          },
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 15
+          }
+        ],
+        "dense": [
+          {
+            "report": "20140005805",
+            "page": 11
+          },
+          {
+            "report": "20240002934",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 2
+          },
+          {
+            "report": "20240002934",
+            "page": 3
+          },
+          {
+            "report": "20240000024",
+            "page": 15
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20140005805",
+            "page": 11
+          },
+          {
+            "report": "20240002934",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 2
+          },
+          {
+            "report": "20240000024",
+            "page": 15
+          },
+          {
+            "report": "20240002934",
+            "page": 3
+          }
+        ]
+      },
+      "ms": 122.39
+    },
+    {
+      "id": "dev-14",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240000024",
+          "page": 5
+        },
+        {
+          "report": "20240000024",
+          "page": 4
+        },
+        {
+          "report": "20240000024",
+          "page": 8
+        },
+        {
+          "report": "20240000024",
+          "page": 7
+        },
+        {
+          "report": "20240000024",
+          "page": 6
+        }
+      ],
+      "score": 9.207,
+      "answer": "The Energy Management phase ends when the Huntest range error (Range Diff) goes below the Range Tol parameter (40 nmi).",
+      "citation": {
+        "report": "20240000024",
+        "page": 5,
+        "url": "https://ntrs.nasa.gov/api/citations/20240000024/downloads/AAS_24_174_Orion_Artemis_I_Entry_Performance.pdf#page=5"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240000024",
+            "page": 5
+          },
+          {
+            "report": "20240000024",
+            "page": 4
+          },
+          {
+            "report": "20240000024",
+            "page": 6
+          },
+          {
+            "report": "20240000024",
+            "page": 8
+          },
+          {
+            "report": "20240000024",
+            "page": 9
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240000024",
+            "page": 5
+          },
+          {
+            "report": "20240000024",
+            "page": 4
+          },
+          {
+            "report": "20240003496",
+            "page": 37
+          },
+          {
+            "report": "20240000024",
+            "page": 8
+          },
+          {
+            "report": "20240000024",
+            "page": 13
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240000024",
+            "page": 5
+          },
+          {
+            "report": "20240000024",
+            "page": 4
+          },
+          {
+            "report": "20240000024",
+            "page": 7
+          },
+          {
+            "report": "20240000024",
+            "page": 9
+          },
+          {
+            "report": "20240003496",
+            "page": 37
+          }
+        ]
+      },
+      "ms": 110.43
+    },
+    {
+      "id": "dev-15",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240000024",
+          "page": 10
+        },
+        {
+          "report": "20240000024",
+          "page": 1
+        },
+        {
+          "report": "20240000024",
+          "page": 16
+        },
+        {
+          "report": "20140005805",
+          "page": 11
+        },
+        {
+          "report": "20140005805",
+          "page": 16
+        }
+      ],
+      "score": 9.0053,
+      "answer": "Orion is required to land within 5.4 nmi of the landing target, and this requirement was met.",
+      "citation": {
+        "report": "20240000024",
+        "page": 10,
+        "url": "https://ntrs.nasa.gov/api/citations/20240000024/downloads/AAS_24_174_Orion_Artemis_I_Entry_Performance.pdf#page=10"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 16
+          },
+          {
+            "report": "20205008553",
+            "page": 6
+          },
+          {
+            "report": "20140005805",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 19
+          },
+          {
+            "report": "20140005805",
+            "page": 16
+          },
+          {
+            "report": "20140005805",
+            "page": 10
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 16
+          },
+          {
+            "report": "20140005805",
+            "page": 16
+          },
+          {
+            "report": "20240000024",
+            "page": 19
+          }
+        ]
+      },
+      "ms": 62.17
+    },
+    {
+      "id": "dev-16",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240005040",
+          "page": 6
+        },
+        {
+          "report": "20240005040",
+          "page": 5
+        },
+        {
+          "report": "20240005040",
+          "page": 7
+        },
+        {
+          "report": "20240005040",
+          "page": 9
+        },
+        {
+          "report": "20240005040",
+          "page": 8
+        }
+      ],
+      "score": 9.372,
+      "answer": "Limited EMI testing of a development unit HLMC at the EMI Laboratory at NASA Glenn Research Center was completed using test methods specified in RTCA DO–160G (Ref.",
+      "citation": {
+        "report": "20240005040",
+        "page": 6,
+        "url": "https://ntrs.nasa.gov/api/citations/20240005040/downloads/TM-20240005040.pdf#page=6"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240002934",
+            "page": 9
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          },
+          {
+            "report": "20240005040",
+            "page": 9
+          },
+          {
+            "report": "20240005040",
+            "page": 11
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          },
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          },
+          {
+            "report": "20240005040",
+            "page": 11
+          }
+        ]
+      },
+      "ms": 71.35
+    },
+    {
+      "id": "dev-17",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240005040",
+          "page": 8
+        },
+        {
+          "report": "20240005040",
+          "page": 10
+        },
+        {
+          "report": "20240005040",
+          "page": 6
+        },
+        {
+          "report": "20240005040",
+          "page": 9
+        },
+        {
+          "report": "20240005040",
+          "page": 7
+        }
+      ],
+      "score": 7.4918,
+      "answer": "Also, note that for each test configuration, noise floor measurements with the HLMC unpowered but with all test support equipment powered, were 15 dB or more lower than the respective limit.",
+      "citation": {
+        "report": "20240005040",
+        "page": 8,
+        "url": "https://ntrs.nasa.gov/api/citations/20240005040/downloads/TM-20240005040.pdf#page=8"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20240014856",
+            "page": 10
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20220018746",
+            "page": 44
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20210011034",
+            "page": 19
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240014856",
+            "page": 18
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20240014856",
+            "page": 10
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          }
+        ]
+      },
+      "ms": 45.28
+    },
+    {
+      "id": "dev-18",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240005040",
+          "page": 8
+        },
+        {
+          "report": "20240005040",
+          "page": 6
+        },
+        {
+          "report": "20240005040",
+          "page": 10
+        },
+        {
+          "report": "20230014021",
+          "page": 4
+        },
+        {
+          "report": "20210011034",
+          "page": 5
+        }
+      ],
+      "score": 7.4912,
+      "answer": "However, given that DO–160G does not address direct current (DC) power buses higher than 270 Vdc, the limit shown would not have applied to the X-57 traction bus and is shown only for reference.",
+      "citation": {
+        "report": "20240005040",
+        "page": 8,
+        "url": "https://ntrs.nasa.gov/api/citations/20240005040/downloads/TM-20240005040.pdf#page=8"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20170007959",
+            "page": 3
+          },
+          {
+            "report": "20210011034",
+            "page": 28
+          },
+          {
+            "report": "20220018746",
+            "page": 62
+          },
+          {
+            "report": "20240005040",
+            "page": 9
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20170007959",
+            "page": 3
+          },
+          {
+            "report": "20210011034",
+            "page": 5
+          },
+          {
+            "report": "20210011034",
+            "page": 198
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20170007959",
+            "page": 3
+          },
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20210011034",
+            "page": 5
+          },
+          {
+            "report": "20240014856",
+            "page": 11
+          }
+        ]
+      },
+      "ms": 46.45
+    },
+    {
+      "id": "dev-19",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240003496",
+          "page": 9
+        },
+        {
+          "report": "20240003496",
+          "page": 7
+        },
+        {
+          "report": "20240003496",
+          "page": 26
+        },
+        {
+          "report": "20240003496",
+          "page": 6
+        },
+        {
+          "report": "20240003496",
+          "page": 35
+        }
+      ],
+      "score": 8.8832,
+      "answer": "NASA/TM-20240003496 5 There are three different interactions between lunar dust and VSAT architecture components that should be considered: infiltration, adhesion, and abrasion.",
+      "citation": {
+        "report": "20240003496",
+        "page": 9,
+        "url": "https://ntrs.nasa.gov/api/citations/20240003496/downloads/TM-20240003496.pdf#page=9"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240003496",
+            "page": 9
+          },
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20240003496",
+            "page": 6
+          },
+          {
+            "report": "20220018746",
+            "page": 99
+          },
+          {
+            "report": "20240003496",
+            "page": 37
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240003496",
+            "page": 6
+          },
+          {
+            "report": "20240003496",
+            "page": 9
+          },
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20240003496",
+            "page": 35
+          },
+          {
+            "report": "20240003496",
+            "page": 26
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240003496",
+            "page": 9
+          },
+          {
+            "report": "20240003496",
+            "page": 6
+          },
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20240003496",
+            "page": 35
+          },
+          {
+            "report": "20240003496",
+            "page": 26
+          }
+        ]
+      },
+      "ms": 55.46
+    },
+    {
+      "id": "dev-20",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240003496",
+          "page": 11
+        },
+        {
+          "report": "20240003496",
+          "page": 7
+        },
+        {
+          "report": "20240003496",
+          "page": 6
+        },
+        {
+          "report": "20240003496",
+          "page": 14
+        },
+        {
+          "report": "20220018746",
+          "page": 65
+        }
+      ],
+      "score": 9.279,
+      "answer": "VSAT Thermal Management in the Presence of Lunar Dust The VSAT thermal management system will keep batteries, avionics, and power management equipment warm through the lunar night, and during the day it will radiate waste heat to the environment, allowing these components to operate within their specified temperature range.",
+      "citation": {
+        "report": "20240003496",
+        "page": 11,
+        "url": "https://ntrs.nasa.gov/api/citations/20240003496/downloads/TM-20240003496.pdf#page=11"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240003496",
+            "page": 11
+          },
+          {
+            "report": "20240003496",
+            "page": 14
+          },
+          {
+            "report": "20220018746",
+            "page": 17
+          },
+          {
+            "report": "20170007959",
+            "page": 8
+          },
+          {
+            "report": "20220018746",
+            "page": 99
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240003496",
+            "page": 11
+          },
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20240003496",
+            "page": 6
+          },
+          {
+            "report": "20240013962",
+            "page": 4
+          },
+          {
+            "report": "20240003496",
+            "page": 33
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240003496",
+            "page": 11
+          },
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20240003496",
+            "page": 14
+          },
+          {
+            "report": "20240003496",
+            "page": 6
+          },
+          {
+            "report": "20240003496",
+            "page": 36
+          }
+        ]
+      },
+      "ms": 72.88
+    },
+    {
+      "id": "dev-21",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240003496",
+          "page": 21
+        },
+        {
+          "report": "20220018746",
+          "page": 59
+        },
+        {
+          "report": "20220018746",
+          "page": 23
+        },
+        {
+          "report": "20240003496",
+          "page": 33
+        },
+        {
+          "report": "20240003496",
+          "page": 34
+        }
+      ],
+      "score": 9.0401,
+      "answer": "On the nightside, the plasma sheath becomes negatively charged and can extend up to 1 km or more from the lunar surface (Figure 8) (Ref.",
+      "citation": {
+        "report": "20240003496",
+        "page": 21,
+        "url": "https://ntrs.nasa.gov/api/citations/20240003496/downloads/TM-20240003496.pdf#page=21"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240003496",
+            "page": 21
+          },
+          {
+            "report": "20220018746",
+            "page": 59
+          },
+          {
+            "report": "20240003496",
+            "page": 20
+          },
+          {
+            "report": "20240003496",
+            "page": 23
+          },
+          {
+            "report": "20240003496",
+            "page": 17
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240003496",
+            "page": 21
+          },
+          {
+            "report": "20240003496",
+            "page": 20
+          },
+          {
+            "report": "20220018746",
+            "page": 100
+          },
+          {
+            "report": "20240003496",
+            "page": 33
+          },
+          {
+            "report": "20240003496",
+            "page": 34
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240003496",
+            "page": 21
+          },
+          {
+            "report": "20240003496",
+            "page": 20
+          },
+          {
+            "report": "20220018746",
+            "page": 59
+          },
+          {
+            "report": "20220018746",
+            "page": 100
+          },
+          {
+            "report": "20240003496",
+            "page": 17
+          }
+        ]
+      },
+      "ms": 64.08
+    },
+    {
+      "id": "dev-22",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240013962",
+          "page": 1
+        },
+        {
+          "report": "20220018746",
+          "page": 34
+        },
+        {
+          "report": "20220018746",
+          "page": 46
+        },
+        {
+          "report": "20220018746",
+          "page": 62
+        },
+        {
+          "report": "20220018746",
+          "page": 38
+        }
+      ],
+      "score": 9.5437,
+      "answer": "These preliminary R2D2 tests have taken place in Glenn Research Center’s VF-13 using 12”x12” Graphite Fiber Reinforced Composite (GFRC) radiators and JSC-1A lunar regolith simulant.",
+      "citation": {
+        "report": "20240013962",
+        "page": 1,
+        "url": "https://ntrs.nasa.gov/api/citations/20240013962/downloads/Leibach%20Ppr_R2D2_NETS25_20240013962.pdf#page=1"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240013962",
+            "page": 1
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          },
+          {
+            "report": "20230000182",
+            "page": 1
+          },
+          {
+            "report": "20220018746",
+            "page": 101
+          },
+          {
+            "report": "20220018746",
+            "page": 34
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20240003496",
+            "page": 36
+          },
+          {
+            "report": "20220018746",
+            "page": 38
+          },
+          {
+            "report": "20220018746",
+            "page": 101
+          },
+          {
+            "report": "20220018746",
+            "page": 46
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240003496",
+            "page": 7
+          },
+          {
+            "report": "20220018746",
+            "page": 46
+          },
+          {
+            "report": "20220018746",
+            "page": 38
+          },
+          {
+            "report": "20220018746",
+            "page": 101
+          },
+          {
+            "report": "20240013962",
+            "page": 1
+          }
+        ]
+      },
+      "ms": 83.31
+    },
+    {
+      "id": "dev-23",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240013962",
+          "page": 2
+        },
+        {
+          "report": "20170007959",
+          "page": 6
+        },
+        {
+          "report": "20170007959",
+          "page": 5
+        },
+        {
+          "report": "20240013962",
+          "page": 3
+        },
+        {
+          "report": "20170007959",
+          "page": 4
+        }
+      ],
+      "score": 7.1171,
+      "answer": "Additionally four thermocouples were attached down the length of each heat pipe, ensuring that there is one over the evaporator and one over the condenser.",
+      "citation": {
+        "report": "20240013962",
+        "page": 2,
+        "url": "https://ntrs.nasa.gov/api/citations/20240013962/downloads/Leibach%20Ppr_R2D2_NETS25_20240013962.pdf#page=2"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20240013962",
+            "page": 1
+          },
+          {
+            "report": "20240003496",
+            "page": 13
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          },
+          {
+            "report": "20170007959",
+            "page": 13
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20170007959",
+            "page": 5
+          },
+          {
+            "report": "20240013962",
+            "page": 3
+          },
+          {
+            "report": "20170007959",
+            "page": 12
+          },
+          {
+            "report": "20170007959",
+            "page": 6
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20240003496",
+            "page": 13
+          },
+          {
+            "report": "20240013962",
+            "page": 1
+          },
+          {
+            "report": "20170007959",
+            "page": 6
+          },
+          {
+            "report": "20240013962",
+            "page": 3
+          }
+        ]
+      },
+      "ms": 110.79
+    },
+    {
+      "id": "dev-24",
+      "positive": true,
+      "rank": 1,
+      "hit": true,
+      "answered": true,
+      "located": true,
+      "valid": true,
+      "ranking": [
+        {
+          "report": "20240013962",
+          "page": 3
+        },
+        {
+          "report": "20240005040",
+          "page": 10
+        },
+        {
+          "report": "20220018746",
+          "page": 82
+        },
+        {
+          "report": "20170007959",
+          "page": 5
+        },
+        {
+          "report": "20240013962",
+          "page": 4
+        }
+      ],
+      "score": 8.4981,
+      "answer": "A MATLAB script was written to identify the X-Y pixel locations of the nine visible thermocouples on a single radiator panel and return the average pixel intensity value in a 5x5 pixel square around each location.",
+      "citation": {
+        "report": "20240013962",
+        "page": 3,
+        "url": "https://ntrs.nasa.gov/api/citations/20240013962/downloads/Leibach%20Ppr_R2D2_NETS25_20240013962.pdf#page=3"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240013962",
+            "page": 3
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20220018746",
+            "page": 82
+          },
+          {
+            "report": "20240014856",
+            "page": 17
+          },
+          {
+            "report": "20240013701",
+            "page": 16
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240013962",
+            "page": 3
+          },
+          {
+            "report": "20170007959",
+            "page": 5
+          },
+          {
+            "report": "20220018746",
+            "page": 83
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20240013962",
+            "page": 2
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240013962",
+            "page": 3
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20170007959",
+            "page": 5
+          },
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20220018746",
+            "page": 82
+          }
+        ]
+      },
+      "ms": 46.73
+    },
+    {
+      "id": "dev-25",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20240013701",
+          "page": 9
+        },
+        {
+          "report": "20205008552",
+          "page": 8
+        },
+        {
+          "report": "20240001510",
+          "page": 6
+        },
+        {
+          "report": "20205008552",
+          "page": 15
+        },
+        {
+          "report": "20205008552",
+          "page": 2
+        }
+      ],
+      "score": -0.6598,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20205008553",
+            "page": 3
+          },
+          {
+            "report": "20205008553",
+            "page": 2
+          },
+          {
+            "report": "20205008552",
+            "page": 15
+          },
+          {
+            "report": "20240001510",
+            "page": 8
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20260000582",
+            "page": 2
+          },
+          {
+            "report": "20240013701",
+            "page": 9
+          },
+          {
+            "report": "20240001510",
+            "page": 6
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20240001510",
+            "page": 6
+          },
+          {
+            "report": "20240013701",
+            "page": 9
+          },
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20260000582",
+            "page": 2
+          }
+        ]
+      },
+      "ms": 43.17
+    },
+    {
+      "id": "dev-26",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20240000024",
+          "page": 1
+        },
+        {
+          "report": "20240000024",
+          "page": 16
+        },
+        {
+          "report": "20240000024",
+          "page": 13
+        },
+        {
+          "report": "20240000024",
+          "page": 18
+        },
+        {
+          "report": "20240000024",
+          "page": 9
+        }
+      ],
+      "score": -4.443,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240002934",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 11
+          },
+          {
+            "report": "20240000024",
+            "page": 7
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 18
+          },
+          {
+            "report": "20240003496",
+            "page": 36
+          },
+          {
+            "report": "20240000024",
+            "page": 2
+          },
+          {
+            "report": "20240002934",
+            "page": 14
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240000024",
+            "page": 9
+          },
+          {
+            "report": "20240000024",
+            "page": 18
+          },
+          {
+            "report": "20240002934",
+            "page": 10
+          }
+        ]
+      },
+      "ms": 45.25
+    },
+    {
+      "id": "dev-27",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": true,
+      "located": true,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20240005040",
+          "page": 11
+        },
+        {
+          "report": "20240005040",
+          "page": 8
+        },
+        {
+          "report": "20240005040",
+          "page": 7
+        },
+        {
+          "report": "20240005040",
+          "page": 6
+        },
+        {
+          "report": "20240005040",
+          "page": 9
+        }
+      ],
+      "score": 2.9793,
+      "answer": "NASA/TM-20240005040 7 Figure 6.—HLMC test setup with LC common-mode filter.",
+      "citation": {
+        "report": "20240005040",
+        "page": 11,
+        "url": "https://ntrs.nasa.gov/api/citations/20240005040/downloads/TM-20240005040.pdf#page=11"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          },
+          {
+            "report": "20240005040",
+            "page": 11
+          },
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 9
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240005040",
+            "page": 11
+          },
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20240005040",
+            "page": 11
+          },
+          {
+            "report": "20240005040",
+            "page": 7
+          },
+          {
+            "report": "20240005040",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 10
+          }
+        ]
+      },
+      "ms": 45.27
+    },
+    {
+      "id": "dev-28",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20205008552",
+          "page": 3
+        },
+        {
+          "report": "20220018746",
+          "page": 101
+        },
+        {
+          "report": "20240005040",
+          "page": 14
+        },
+        {
+          "report": "20205008552",
+          "page": 2
+        },
+        {
+          "report": "20205008552",
+          "page": 4
+        }
+      ],
+      "score": -6.8209,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20220018746",
+            "page": 29
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20205008552",
+            "page": 2
+          },
+          {
+            "report": "20180006746",
+            "page": 14
+          },
+          {
+            "report": "20205008552",
+            "page": 18
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240003496",
+            "page": 36
+          },
+          {
+            "report": "20220018746",
+            "page": 102
+          },
+          {
+            "report": "20240003496",
+            "page": 39
+          },
+          {
+            "report": "20205008226",
+            "page": 33
+          },
+          {
+            "report": "20205008226",
+            "page": 1
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20240003496",
+            "page": 36
+          },
+          {
+            "report": "20220018746",
+            "page": 29
+          },
+          {
+            "report": "20220018746",
+            "page": 102
+          },
+          {
+            "report": "20240003496",
+            "page": 39
+          }
+        ]
+      },
+      "ms": 64.24
+    },
+    {
+      "id": "dev-29",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20240001510",
+          "page": 8
+        },
+        {
+          "report": "20205008552",
+          "page": 8
+        },
+        {
+          "report": "20220018746",
+          "page": 98
+        },
+        {
+          "report": "20240003496",
+          "page": 37
+        },
+        {
+          "report": "20210011034",
+          "page": 198
+        }
+      ],
+      "score": -6.9559,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          },
+          {
+            "report": "20220018746",
+            "page": 100
+          },
+          {
+            "report": "20220018746",
+            "page": 102
+          }
+        ],
+        "dense": [
+          {
+            "report": "20220018746",
+            "page": 102
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          },
+          {
+            "report": "20220018746",
+            "page": 98
+          },
+          {
+            "report": "20240003496",
+            "page": 37
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 8
+          },
+          {
+            "report": "20220018746",
+            "page": 102
+          },
+          {
+            "report": "20240005040",
+            "page": 2
+          },
+          {
+            "report": "20240001510",
+            "page": 8
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          }
+        ]
+      },
+      "ms": 38.77
+    },
+    {
+      "id": "dev-30",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": true,
+      "located": true,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20230014021",
+          "page": 2
+        },
+        {
+          "report": "20240005040",
+          "page": 14
+        },
+        {
+          "report": "20240005040",
+          "page": 5
+        },
+        {
+          "report": "20170007959",
+          "page": 10
+        },
+        {
+          "report": "20230014021",
+          "page": 1
+        }
+      ],
+      "score": 0.518,
+      "answer": "2 TEST SETUP The X-57 cruise motor GVT was conducted from April to May 2023 in Hangar 4840, Bay 5 at NASA AFRC, using an impact hammer to provide the input excitation force.",
+      "citation": {
+        "report": "20230014021",
+        "page": 2,
+        "url": "https://ntrs.nasa.gov/api/citations/20230014021/downloads/X-57_CM_GVT_IMAC_2024%20Extended%20Abstract_revA.pdf#page=2"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240005040",
+            "page": 14
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          },
+          {
+            "report": "20170007959",
+            "page": 10
+          },
+          {
+            "report": "20230014021",
+            "page": 4
+          },
+          {
+            "report": "20240005040",
+            "page": 1
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240005040",
+            "page": 14
+          },
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20180006746",
+            "page": 9
+          },
+          {
+            "report": "20240014856",
+            "page": 23
+          },
+          {
+            "report": "20230014021",
+            "page": 2
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240005040",
+            "page": 14
+          },
+          {
+            "report": "20240005040",
+            "page": 6
+          },
+          {
+            "report": "20170007959",
+            "page": 10
+          },
+          {
+            "report": "20240005040",
+            "page": 5
+          },
+          {
+            "report": "20240005040",
+            "page": 1
+          }
+        ]
+      },
+      "ms": 72.78
+    },
+    {
+      "id": "dev-31",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20240013962",
+          "page": 1
+        },
+        {
+          "report": "20170007959",
+          "page": 6
+        },
+        {
+          "report": "20240013962",
+          "page": 2
+        },
+        {
+          "report": "20240013962",
+          "page": 5
+        },
+        {
+          "report": "20240014856",
+          "page": 13
+        }
+      ],
+      "score": -0.8994,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20240013962",
+            "page": 1
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          },
+          {
+            "report": "20240013962",
+            "page": 4
+          },
+          {
+            "report": "20240013962",
+            "page": 3
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20240013962",
+            "page": 1
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          },
+          {
+            "report": "20170007959",
+            "page": 6
+          },
+          {
+            "report": "20240013962",
+            "page": 4
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240013962",
+            "page": 2
+          },
+          {
+            "report": "20240013962",
+            "page": 1
+          },
+          {
+            "report": "20240013962",
+            "page": 5
+          },
+          {
+            "report": "20240013962",
+            "page": 4
+          },
+          {
+            "report": "20240013962",
+            "page": 3
+          }
+        ]
+      },
+      "ms": 75.07
+    },
+    {
+      "id": "dev-32",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": true,
+      "located": true,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20220018746",
+          "page": 60
+        },
+        {
+          "report": "20240003496",
+          "page": 14
+        },
+        {
+          "report": "20220018746",
+          "page": 63
+        },
+        {
+          "report": "20240003496",
+          "page": 26
+        },
+        {
+          "report": "20220018746",
+          "page": 66
+        }
+      ],
+      "score": 4.0861,
+      "answer": "Initial estimates during Surveyor indicated densities of up to 104 m–3; however, recent analysis of the dust cloud by Clementine and the Lunar Reconnaissance Orbiter (LRO) indicated a density closer to 1 m–3 (Horanyi et al., 2021).",
+      "citation": {
+        "report": "20220018746",
+        "page": 60,
+        "url": "https://ntrs.nasa.gov/api/citations/20220018746/downloads/TP-20220018746.pdf#page=60"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20220018746",
+            "page": 25
+          },
+          {
+            "report": "20220018746",
+            "page": 60
+          },
+          {
+            "report": "20240003496",
+            "page": 14
+          },
+          {
+            "report": "20220018746",
+            "page": 99
+          },
+          {
+            "report": "20220018746",
+            "page": 63
+          }
+        ],
+        "dense": [
+          {
+            "report": "20220018746",
+            "page": 100
+          },
+          {
+            "report": "20220018746",
+            "page": 66
+          },
+          {
+            "report": "20240003496",
+            "page": 6
+          },
+          {
+            "report": "20220018746",
+            "page": 12
+          },
+          {
+            "report": "20220018746",
+            "page": 98
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20220018746",
+            "page": 25
+          },
+          {
+            "report": "20220018746",
+            "page": 100
+          },
+          {
+            "report": "20240003496",
+            "page": 14
+          },
+          {
+            "report": "20220018746",
+            "page": 63
+          },
+          {
+            "report": "20220018746",
+            "page": 69
+          }
+        ]
+      },
+      "ms": 47.64
+    },
+    {
+      "id": "dev-33",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": false,
+      "located": false,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20240002934",
+          "page": 3
+        },
+        {
+          "report": "20240002934",
+          "page": 4
+        },
+        {
+          "report": "20240000024",
+          "page": 1
+        },
+        {
+          "report": "20240002934",
+          "page": 1
+        },
+        {
+          "report": "20240000024",
+          "page": 10
+        }
+      ],
+      "score": -6.6827,
+      "answer": null,
+      "citation": null,
+      "stages": {
+        "bm25": [
+          {
+            "report": "20220018746",
+            "page": 43
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240014856",
+            "page": 8
+          },
+          {
+            "report": "20220018746",
+            "page": 97
+          },
+          {
+            "report": "20240000024",
+            "page": 2
+          }
+        ],
+        "dense": [
+          {
+            "report": "20240002934",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 18
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240003496",
+            "page": 2
+          },
+          {
+            "report": "20220018746",
+            "page": 97
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20240002934",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 1
+          },
+          {
+            "report": "20240000024",
+            "page": 18
+          },
+          {
+            "report": "20240000024",
+            "page": 10
+          },
+          {
+            "report": "20240002934",
+            "page": 3
+          }
+        ]
+      },
+      "ms": 120.84
+    },
+    {
+      "id": "dev-34",
+      "positive": false,
+      "rank": null,
+      "hit": false,
+      "answered": true,
+      "located": true,
+      "valid": false,
+      "ranking": [
+        {
+          "report": "20260000582",
+          "page": 10
+        },
+        {
+          "report": "20240015197",
+          "page": 23
+        },
+        {
+          "report": "20260000582",
+          "page": 1
+        },
+        {
+          "report": "20180006746",
+          "page": 13
+        },
+        {
+          "report": "20205008552",
+          "page": 5
+        }
+      ],
+      "score": 2.0272,
+      "answer": "Tzanetos, \"Mars Science Helicopter: Conceptual Design of the Next Generation of Mars Rotorcraft,\" in AIAA Ascend Conference, Virtual, November 16- 18, 2020. [13] H.",
+      "citation": {
+        "report": "20260000582",
+        "page": 10,
+        "url": "https://ntrs.nasa.gov/api/citations/20260000582/downloads/KaweesaTVF2026_paper.pdf#page=10"
+      },
+      "stages": {
+        "bm25": [
+          {
+            "report": "20205008552",
+            "page": 5
+          },
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20260000582",
+            "page": 2
+          },
+          {
+            "report": "20240015197",
+            "page": 2
+          },
+          {
+            "report": "20260000582",
+            "page": 1
+          }
+        ],
+        "dense": [
+          {
+            "report": "20205008552",
+            "page": 5
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20205008552",
+            "page": 18
+          },
+          {
+            "report": "20180006746",
+            "page": 13
+          },
+          {
+            "report": "20240001510",
+            "page": 7
+          }
+        ],
+        "fusion": [
+          {
+            "report": "20205008552",
+            "page": 5
+          },
+          {
+            "report": "20205008552",
+            "page": 17
+          },
+          {
+            "report": "20205008553",
+            "page": 6
+          },
+          {
+            "report": "20205008552",
+            "page": 3
+          },
+          {
+            "report": "20260000582",
+            "page": 10
+          }
+        ]
+      },
+      "ms": 56.5
+    }
+  ],
+  "ablations": {
+    "bm25": {
+      "hits": 23,
+      "top1": 22,
+      "recall_at_5": 0.9583333333333334
+    },
+    "dense": {
+      "hits": 23,
+      "top1": 19,
+      "recall_at_5": 0.9583333333333334
+    },
+    "fusion": {
+      "hits": 23,
+      "top1": 20,
+      "recall_at_5": 0.9583333333333334
+    }
+  },
+  "manifest_sha256": "88d128b32f7c384553fb33fa482368b1c931f581f25f7afa28e3534df6a4e08d",
+  "dataset_sha256": "757637969db00c7e9173a9770155d1dfe2e15bf786535b64f4f16d227b683133",
+  "reports": 20,
+  "pages": 728,
+  "passages": 8592,
+  "indexed_pages": 634,
+  "environment": {
+    "arch": "arm64",
+    "python": "3.12.16",
+    "os": "Darwin"
+  },
+  "latency_ms": {
+    "median": 63.125,
+    "p95": 114.31
+  }
+}
