@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NASA report search</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><nav>
+<a href="/" class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h13v4H3zm0 6h10v4H3zm0 6h7v4H3z"/><circle cx="17.5" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 17 4 4-1.5 1.5-4-4z"/></svg>Report search</a>
+<button id="browse">Library</button><button id="theme" aria-label="Change color scheme"></button>
+</nav></header>
+<main>
+<h1>NASA technical reports</h1>
+<p id="summary">Loading the report library…</p>
+<form>
+<textarea required maxlength="500" rows="2" aria-label="Question" placeholder="Ask a question about these reports" id="q"></textarea>
+<button class="primary" id="submit" disabled>Search <span aria-hidden="true">↗</span></button>
+</form>
+<div id="status" role="status"></div>
+<section id="result" hidden>
+<div class="evidence">
+<h2>Answer from the report</h2>
+<blockquote id="quote"></blockquote>
+<p class="mono" id="source"></p>
+<h3 id="title"></h3>
+<div class="actions"><button id="view"></button><a id="pdf" target="_blank" rel="noreferrer">NASA PDF ↗</a><button id="copy">Copy citation</button></div>
+</div>
+<button id="preview" aria-label="Enlarge cited page"><canvas id="thumb"></canvas></button>
+</section>
+<section id="examples">
+<h2>Example questions</h2>
+<button>How close to the landing target was Orion required to land?</button>
+<button>How did the sweep amplitude on Flight 69 differ from Flight 68?</button>
+<button>Which lunar regolith simulant was used in preliminary R2D2 tests?</button>
+<button>How far below the limit were noise floor measurements with the HLMC unpowered?</button>
+</section>
+</main>
+<dialog id="library" aria-labelledby="libtitle">
+<div class="bar"><h2 id="libtitle">Report library</h2><button class="close">Close</button></div>
+<input type="search" id="filter" placeholder="Filter by title, topic or NTRS ID" aria-label="Filter reports">
+<p>Quality estimates text extraction from 0 to 1. Tables and figures may lower the score.</p>
+<div id="books"></div>
+</dialog>
+<dialog id="reader" aria-label="PDF page viewer">
+<div class="bar"><button id="prev" aria-label="Previous page">←</button><span class="mono" id="number"></span><button id="next" aria-label="Next page">→</button><button class="close">Close</button></div>
+<h3 id="paper"></h3><p id="problem" role="status"></p>
+<div class="actions"><button id="zoom">Zoom in</button><a id="original" target="_blank" rel="noreferrer">NASA PDF ↗</a></div>
+<div class="sheet"><canvas id="page"></canvas></div>
+
+</dialog>
+</body>
+</html>

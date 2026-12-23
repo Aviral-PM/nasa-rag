@@ -13,10 +13,10 @@ dependencies = ["numpy==2.5.5","onnxruntime==1.32.0","pypdfium2==5.16.0","tokeni
 nasa-search = "nasa.__main__:main"
 
 [tool.setuptools]
-packages = ["nasa"]
+packages = ["nasa","nasa.web"]
 
 [tool.setuptools.package-data]
-nasa = ["*.json", "*.html"]
+nasa = ["*.json", "web/*"]
 
 [tool.mypy]
 ignore_missing_imports = true
