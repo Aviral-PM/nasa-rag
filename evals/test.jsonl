@@ -1,0 +1,34 @@
+{"id": "test-01", "question": "What radius and solidity are given for the optimized MSH hexacopter blade?", "report": "20240013701", "page": 8, "anchor": "0.64 m and solidity = 0.142"}
+{"id": "test-02", "question": "What minimum thickness ratio was imposed on the two inboard sections?", "report": "20240013701", "page": 10, "anchor": "8%"}
+{"id": "test-03", "question": "In which region might a robotic assistant search ancient sediment for biosignatures?", "report": "20205008553", "page": 1, "anchor": "Mawrth Vallis"}
+{"id": "test-04", "question": "What changes raised lift capabilities while keeping the same rotor radius as Ingenuity?", "report": "20205008553", "page": 2, "anchor": "Increasing the blade area and having a larger motor and battery"}
+{"id": "test-05", "question": "What was the total MSH blade structural mass with carbon fiber and foam core?", "report": "20260000582", "page": 3, "anchor": "0.0713kg"}
+{"id": "test-06", "question": "Which finite element analysis tool was used for the non-rotating modal frequency analysis of the blade?", "report": "20260000582", "page": 3, "anchor": "Abaqus/CAE"}
+{"id": "test-07", "question": "Why do rough airfoils perform better at slightly lower Reynolds numbers?", "report": "20180006746", "page": 3, "anchor": "roughness contribution to boundary layer transition"}
+{"id": "test-08", "question": "What quasi-static launch loads were considered for the MSH rotor arms and fuselage?", "report": "20240015197", "page": 1, "anchor": "26G"}
+{"id": "test-09", "question": "For the base case with 1.5mm arms and no stiffeners, how many elements were in the finest mesh?", "report": "20240015197", "page": 12, "anchor": "over 500,000 elements"}
+{"id": "test-10", "question": "What did date of launch act as a proxy for in the Monte Carlo simulations?", "report": "20140005805", "page": 2, "anchor": "proxy for weather"}
+{"id": "test-11", "question": "How many degrees of freedom does the ANTARES simulation have?", "report": "20140005805", "page": 9, "anchor": "six degree of freedom"}
+{"id": "test-12", "question": "Which Orion hatch design won the weighted AoA analysis?", "report": "20240002934", "page": 4, "anchor": "10-latch pneumatic"}
+{"id": "test-13", "question": "What was the purpose of the seal between the hatch and frame?", "report": "20240002934", "page": 7, "anchor": "latch preload and electrical grounding"}
+{"id": "test-14", "question": "What did the hinge pins show after disassembly?", "report": "20240002934", "page": 11, "anchor": "galling"}
+{"id": "test-15", "question": "Where and when was the X-57 cruise motor GVT conducted?", "report": "20230014021", "page": 2, "anchor": "April to May 2023 in Hangar 4840, Bay 5"}
+{"id": "test-16", "question": "What kind of tip did the Dytran impulse hammer use?", "report": "20230014021", "page": 3, "anchor": "soft polyurethane"}
+{"id": "test-17", "question": "What drag coefficient was computed at the X-57 cruise lift coefficient of 0.7516?", "report": "20210011034", "page": 5, "anchor": "0.05275"}
+{"id": "test-18", "question": "Which software generated the unstructured computational mesh?", "report": "20210011034", "page": 34, "anchor": "HeldenMesh"}
+{"id": "test-19", "question": "Why was Parallel PowerCable chosen over the other wire types?", "report": "20170007959", "page": 4, "anchor": "compact profile, flexibility, commercial availability, and termination lugs"}
+{"id": "test-20", "question": "How many wires and what gauge make up the supply and return of each cable?", "report": "20170007959", "page": 4, "anchor": "four 10 gauge wires"}
+{"id": "test-21", "question": "How many lunar dust simulants were measured for IR emissivity and solar absorptivity?", "report": "20230000182", "page": 1, "anchor": "13 different"}
+{"id": "test-22", "question": "How did Apollo astronauts remove dust from camera lenses?", "report": "20220018746", "page": 12, "anchor": "special brushes"}
+{"id": "test-23", "question": "How were contaminated O-rings cleaned after leak testing?", "report": "20220018746", "page": 32, "anchor": "acid brush in a uniform circumferential pattern"}
+{"id": "test-24", "question": "When did the EDS panels fly on MISSE–11?", "report": "20220018746", "page": 16, "anchor": "2019"}
+{"id": "test-25", "question": "What is the ISBN of the autobiography by Ingenuity's lead pilot?"}
+{"id": "test-26", "question": "How many shares of Boeing stock did NASA buy last quarter?"}
+{"id": "test-27", "question": "What is the list price of the Dytran impulse hammer used in the test?"}
+{"id": "test-28", "question": "Who won the 2026 Wimbledon men's final?"}
+{"id": "test-29", "question": "Which detergent brand was used to wash the Orion hatch?"}
+{"id": "test-30", "question": "What was the insurance premium for the X-57 cruise motor?"}
+{"id": "test-31", "question": "How many penguins were counted on the Ross Ice Shelf?"}
+{"id": "test-32", "question": "What was the blood type of the first person to walk on the Moon?"}
+{"id": "test-33", "question": "What was the Wi-Fi password for Hangar 4840 during the GVT?"}
+{"id": "test-34", "question": "How many full-time accountants worked on the Mars Science Helicopter?"}

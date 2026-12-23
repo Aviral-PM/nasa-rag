@@ -1,0 +1,34 @@
+{"id": "dev-01", "question": "What maximum horizontal and vertical airspeeds were specified for Ingenuity?", "report": "20240001510", "page": 7, "anchor": "10 m/s horizontally and 3 m/s vertically"}
+{"id": "dev-02", "question": "Why was a minimum thickness set for the Mars Helicopter rotor?", "report": "20240001510", "page": 8, "anchor": "5% because of the high first frequency flapping requirements"}
+{"id": "dev-03", "question": "What code predicted the performance of the final Mars Helicopter rotor?", "report": "20240001510", "page": 8, "anchor": "PROP code"}
+{"id": "dev-04", "question": "What endurance was Maryland's MARV designed for?", "report": "20205008552", "page": 3, "anchor": "endurance of 39 min"}
+{"id": "dev-05", "question": "How much hover time was available with the baseline payload of 2 kg?", "report": "20205008552", "page": 14, "anchor": "15 min"}
+{"id": "dev-06", "question": "How much science payload could the new designs enable in the current Ingenuity form factor?", "report": "20205008552", "page": 17, "anchor": "1.3 kg"}
+{"id": "dev-07", "question": "How does Martian highlands atmospheric density compare with Jezero Crater?", "report": "20205008226", "page": 1, "anchor": "0.01 kg/m3 vs. 0.015"}
+{"id": "dev-08", "question": "What happened to deceleration when vehicle mass increased from 19.8kg to 20kg at 10 degrees collective?", "report": "20205008226", "page": 27, "anchor": "descent cannot be arrested"}
+{"id": "dev-09", "question": "What was the maximum sampling frequency of MEDA data?", "report": "20240014856", "page": 8, "anchor": "up to 2 Hz"}
+{"id": "dev-10", "question": "Where did Ingenuity flights 68 and 69 occur?", "report": "20240014856", "page": 15, "anchor": "Neretva Vallis"}
+{"id": "dev-11", "question": "How did the sweep amplitude on Flight 69 differ from Flight 68?", "report": "20240014856", "page": 16, "anchor": "0.7 degrees compared to 0.6 degrees"}
+{"id": "dev-12", "question": "Why were meaningful JIO responses unavailable for Flight 68?", "report": "20240014856", "page": 20, "anchor": "data quality from Flight 68 was too low"}
+{"id": "dev-13", "question": "How many drogue parachutes did the Orion crew module deploy?", "report": "20240000024", "page": 2, "anchor": "two drogue parachutes"}
+{"id": "dev-14", "question": "At what Range Tol does the Energy Management phase end?", "report": "20240000024", "page": 5, "anchor": "40 nmi"}
+{"id": "dev-15", "question": "How close to the landing target was Orion required to land?", "report": "20240000024", "page": 10, "anchor": "5.4 nmi"}
+{"id": "dev-16", "question": "Where was the development unit HLMC tested for EMI?", "report": "20240005040", "page": 6, "anchor": "NASA Glenn Research Center"}
+{"id": "dev-17", "question": "How far below the limit were noise floor measurements with the HLMC unpowered?", "report": "20240005040", "page": 8, "anchor": "15 dB or more"}
+{"id": "dev-18", "question": "Why did the DO–160G limit not apply to the X-57 traction bus?", "report": "20240005040", "page": 8, "anchor": "higher than 270 Vdc"}
+{"id": "dev-19", "question": "Which interactions between lunar dust and VSAT components should designers consider?", "report": "20240003496", "page": 9, "anchor": "infiltration, adhesion, and abrasion"}
+{"id": "dev-20", "question": "What must the VSAT thermal management system keep warm through the lunar night?", "report": "20240003496", "page": 11, "anchor": "batteries, avionics, and power management equipment"}
+{"id": "dev-21", "question": "How far can the nightside plasma sheath extend above the lunar surface?", "report": "20240003496", "page": 21, "anchor": "up to 1 km or more"}
+{"id": "dev-22", "question": "Which lunar regolith simulant was used in preliminary R2D2 tests?", "report": "20240013962", "page": 1, "anchor": "JSC-1A"}
+{"id": "dev-23", "question": "How many thermocouples ran down the length of each heat pipe?", "report": "20240013962", "page": 2, "anchor": "four thermocouples"}
+{"id": "dev-24", "question": "What pixel area did the MATLAB script average around each thermocouple location?", "report": "20240013962", "page": 3, "anchor": "5x5 pixel square"}
+{"id": "dev-25", "question": "What is the wholesale price of an Ingenuity rotor blade?"}
+{"id": "dev-26", "question": "What beer did the Artemis I recovery crew drink?"}
+{"id": "dev-27", "question": "What is the serial number of the HLMC under test?"}
+{"id": "dev-28", "question": "Which university won the 2011 solar car race?"}
+{"id": "dev-29", "question": "How much annual revenue did AeroVironment report in 2024?"}
+{"id": "dev-30", "question": "What is the warranty period on the X-57 motor controller?"}
+{"id": "dev-31", "question": "How much did the R2D2 radiator test cost in dollars?"}
+{"id": "dev-32", "question": "What is the lunar dust density on Europa?"}
+{"id": "dev-33", "question": "What was the DNA sequence of the microbes recovered by Orion?"}
+{"id": "dev-34", "question": "Who signed the painting of the Mars Science Helicopter?"}
