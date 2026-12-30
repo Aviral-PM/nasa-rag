@@ -1,5 +1,7 @@
 # NASA report search
 
+[![Tests and evaluations](https://github.com/Aviral-PM/nasa-rag/actions/workflows/evals.yml/badge.svg?branch=main)](https://github.com/Aviral-PM/nasa-rag/actions/workflows/evals.yml)
+
 The [held-out evaluation](results/test.json) found the reference page for **24 of 24 questions**. The system answered 23 with a passage from the correct PDF page and declined the remaining question. It also declined all 10 questions without an answer in the collection.
 
 [![Development case 15, Orion landing requirement and the preview of PDF page 10](docs/orion.png)](results/dev.json)
