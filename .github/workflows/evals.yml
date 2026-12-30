@@ -1,0 +1,55 @@
+name: Tests and evaluations
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install project and browser test dependency
+        run: |
+          make setup PYTHON="$(command -v python)"
+          .venv/bin/python -m pip install --no-deps --no-build-isolation .
+          npm install --prefix "$RUNNER_TEMP/browser" --ignore-scripts --no-audit --no-fund playwright@1.62.1
+          google-chrome --version
+      - name: Build the index from checksum-verified reports and models
+        run: make index
+      - name: Lint, type-check, test and build the wheel
+        run: make check
+      - name: Run development and held-out evaluations
+        run: |
+          make dev
+          make held-out
+          .venv/bin/python - <<'PY'
+          import json
+          from pathlib import Path
+          for split in ("dev", "test"):
+              result, = Path("data").glob(f"{split}-*.json")
+              report = json.loads(result.read_text())
+              summary = report["summary"]
+              print(split, summary)
+              if (report["split"] != split or len(report["rows"]) != 34
+                      or (summary["answerable"], summary["unanswerable"]) != (24, 10)):
+                  raise SystemExit(f"Incomplete {split} evaluation")
+              for key, minimum in {"recall_at_5": .85, "citation_validity": .95,
+                                   "correct_abstentions": 8}.items():
+                  if not summary[key] >= minimum or summary["passed"][key] is not True:
+                      raise SystemExit(f"{split} failed {key}")
+          PY
+      - name: Exercise the UI in desktop and mobile Chrome
+        run: |
+          .venv/bin/python -m nasa serve &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 15 --retry-delay 2 --retry-connrefused http://127.0.0.1:8765/api/reports >/dev/null
+          NODE_PATH="$RUNNER_TEMP/browser/node_modules" make browser
