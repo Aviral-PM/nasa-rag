@@ -18,7 +18,7 @@ Quality estimates text readability. The score is 70% the share of pages containi
 
 [The engine](nasa/search.py) retrieves passages with BM25 and an exact NumPy dot product over unit-normalized MiniLM vectors. Each path contributes up to 64 ranks to reciprocal rank fusion with offset 20. The MS MARCO cross-encoder scores the first 24 fused candidates. The best passage per distinct page determines the ranking. Below a top logit of 6.0 the system declines to answer. Above the cutoff it returns the extracted passage unchanged. Relevance alone can mistake a related statement for an answer. Cross-page reasoning and free-form synthesis are outside the scope of this release.
 
-Both [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [ms-marco-MiniLM-L-6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2) run with the CPU backend in ONNX Runtime. [Artifact pins](nasa/models.py) include both tokenizers. Use the reference architecture when comparing logits. Small differences near the cutoff can change decisions. The interface uses the Brahman OS kit and [Geist fonts](nasa/web/GEIST-OFL.txt).
+Both [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [ms-marco-MiniLM-L-6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2) run with the CPU backend in ONNX Runtime. [Artifact pins](nasa/models.py) include both tokenizers. Use the reference architecture when comparing logits. Small differences near the cutoff can change decisions. The search interface uses [Geist fonts](nasa/web/GEIST-OFL.txt).
 
 ## API
 
